@@ -29,7 +29,7 @@ export const metadata = buildPageMetadata({
 let work = [
   {
     title: 'AI Engineering & Research Lead - Kollestee UK Global',
-    meta: 'Mar 2026 - now',
+    meta: 'Mar 2026 - Sep 2026',
     href: 'https://kollestee.co.uk/',
     linkLabel: 'kollestee.co.uk',
     blurb:
