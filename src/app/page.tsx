@@ -33,7 +33,7 @@ let work = [
     href: 'https://kollestee.co.uk/',
     linkLabel: 'kollestee.co.uk',
     blurb:
-      'Leading the company’s applied AI research and engineering - taking bold ideas from first experiments all the way to real products in the hands of the end users, and making sure those products are built on rock-solid foundations that stand up in production.',
+      'Led the company’s applied AI research and engineering - taking bold ideas from first experiments all the way to real products in the hands of the end users, and making sure those products were built on rock-solid foundations that stand up in production.',
   },
   {
     title: 'AI & Data Analytics Software Engineer - ProBuild360',
@@ -149,11 +149,6 @@ let personSchema = {
       addressLocality: 'Birmingham',
       addressCountry: 'GB',
     },
-    worksFor: {
-      '@type': 'Organization',
-      name: 'Kollestee UK Global',
-      url: 'https://kollestee.co.uk/',
-    },
     alumniOf: [
       {
         '@type': 'CollegeOrUniversity',
@@ -222,8 +217,8 @@ export default async function Home() {
           <p className="mt-6 text-lg leading-relaxed text-zinc-600 dark:text-zinc-300">
             I build and ship cool and innovative products from scratch - from AI
             systems to full-stack software applications - most of it running
-            quietly in production for people who depend on it. I currently lead
-            applied AI research and engineering at Kollestee UK Global.
+            quietly in production for people who depend on it. Most recently, I
+            led applied AI research and engineering at Kollestee UK Global.
             Previously, I worked as a Software Engineer and Machine Learning
             Engineer across startups and mid-sized companies, while earning a
             BSc in Computer Science and an MSc in Artificial Intelligence.
