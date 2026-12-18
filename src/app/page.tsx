@@ -57,7 +57,7 @@ let work = [
     href: 'https://codeyourfuture.io/',
     linkLabel: 'codeyourfuture.io',
     blurb:
-      'I lead and co-lead Saturday classes on the Intro to Programming course, teaching JavaScript, Python, Git, Jest and SQL to career-changers with no coding background, and reviewing their code in class and through the week.',
+      'I led and co-led Saturday classes on the Intro to Programming course, teaching JavaScript, Python, Git, Jest and SQL to career-changers with no coding background, and reviewing their code in class and through the week.',
   },
   {
     title: 'Software Engineer Intern - Invitelecom',
