@@ -53,7 +53,7 @@ let work = [
   },
   {
     title: 'Volunteer Software Engineering Mentor - CodeYourFuture',
-    meta: 'Sep 2020 - now',
+    meta: 'Sep 2020 - Sep 2026',
     href: 'https://codeyourfuture.io/',
     linkLabel: 'codeyourfuture.io',
     blurb:
